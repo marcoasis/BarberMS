@@ -1,0 +1,6 @@
+@BarberMS.Server_HostAddress = http://localhost:5039
+
+GET {{BarberMS.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
